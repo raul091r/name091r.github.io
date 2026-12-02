@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" role="img" aria-labelledby="title">
+  <title id="title">Hour of Code activity screenshot placeholder two</title>
+  <rect width="900" height="620" fill="#101a30"/>
+  <rect x="135" y="85" width="630" height="400" rx="10" fill="#203d5d"/>
+  <g stroke="#345571" stroke-width="2">
+    <path d="M198 85v400M261 85v400M324 85v400M387 85v400M450 85v400M513 85v400M576 85v400M639 85v400M702 85v400"/>
+    <path d="M135 148h630M135 211h630M135 274h630M135 337h630M135 400h630"/>
+  </g>
+  <path d="M229 180 450 274l189-63-126 189-252-63" fill="none" stroke="#65eadf" stroke-linecap="round" stroke-linejoin="round" stroke-width="10"/>
+  <circle cx="229" cy="180" r="18" fill="#ff71ad"/><circle cx="513" cy="400" r="20" fill="#ff71ad"/>
+  <text x="450" y="535" fill="#65eadf" font-family="monospace" font-size="19" text-anchor="middle">REPLACE WITH A SECOND ACTIVITY SCREENSHOT</text>
+</svg>

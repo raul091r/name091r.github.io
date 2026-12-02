@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" role="img" aria-labelledby="title">
+  <title id="title">Robotics project photo placeholder two</title>
+  <rect width="900" height="620" fill="#101a30"/>
+  <rect x="108" y="88" width="684" height="398" rx="10" fill="#182843" stroke="#38526d" stroke-width="3"/>
+  <g fill="#ff71ad" stroke="#65eadf" stroke-width="4">
+    <rect x="175" y="172" width="190" height="110" rx="8"/>
+    <rect x="535" y="172" width="190" height="110" rx="8"/>
+    <rect x="355" y="338" width="190" height="92" rx="8"/>
+  </g>
+  <g fill="#101a30" font-family="monospace" font-size="21" text-anchor="middle">
+    <text x="270" y="235">SENSOR</text><text x="630" y="235">MOTOR</text><text x="450" y="392">CONTROLLER</text>
+  </g>
+  <g fill="none" stroke="#65eadf" stroke-width="5"><path d="M365 227h70v157h-80M535 227h-70v157h80"/></g>
+  <text x="450" y="535" fill="#65eadf" font-family="monospace" font-size="19" text-anchor="middle">REPLACE WITH A SECOND ROBOTICS PHOTO</text>
+</svg>

@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="A look at Raul's Logic Gates, Hour of Code, and Robotics projects.">
+    <title>Projects | Raul</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Orbitron:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/base.css">
+    <link rel="stylesheet" href="../assets/css/layout.css">
+    <link rel="stylesheet" href="../assets/css/components.css">
+    <link rel="stylesheet" href="../assets/css/pages.css">
+    <script src="../assets/js/nav.js" defer></script>
+    <script src="../assets/js/gallery.js" defer></script>
+    <script src="../assets/js/main.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="wordmark" href="../index.html" aria-label="Raul, home">raul<span>.</span></a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+          <span class="sr-only">Open navigation menu</span>
+          <span class="nav-toggle__line"></span>
+          <span class="nav-toggle__line"></span>
+        </button>
+        <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+          <a href="../index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="projects.html" aria-current="page">Projects</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="page-hero container">
+        <p class="eyebrow">Things I’ve worked on / 03</p>
+        <h1>Small projects.<br><span>Real things to learn from.</span></h1>
+        <p class="page-lede">I’ve added photos from our Logic Gates build, our Hour of Code visit, and our EV3 Robotics project. Some other gallery slides are still placeholders.</p>
+      </section>
+
+      <section class="project-list container" aria-label="Projects">
+        <article class="project-card" id="logic-gates">
+          <div class="project-card__gallery" data-gallery aria-label="Logic Gates project images">
+            <div class="gallery-images">
+              <img class="gallery-image gallery-image--portrait" src="../assets/images/projects/logic-gates-breadboard-01.jpg" alt="Breadboard circuit wired with transistors, jumper wires, resistors, and an LED" width="768" height="1024">
+              <img class="gallery-image gallery-image--portrait" src="../assets/images/projects/logic-gates-breadboard-02.jpg" alt="A second view of the team's transistor logic gate circuit on a breadboard" width="768" height="1024" hidden>
+            </div>
+            <div class="gallery-controls">
+              <span class="gallery-count" aria-live="polite">01 / 02</span>
+              <div class="gallery-buttons">
+                <button class="gallery-button" type="button" data-gallery-prev aria-label="Previous Logic Gates image">←</button>
+                <button class="gallery-button" type="button" data-gallery-next aria-label="Next Logic Gates image">→</button>
+              </div>
+            </div>
+          </div>
+          <div class="project-card__info">
+            <p class="eyebrow">Project 01 / Digital logic</p>
+            <h2>Logic Gates</h2>
+            <p>Our team built NOT, AND, and OR gates using a breadboard, transistors, and other components.</p>
+            <a class="text-link project-video-link" href="https://youtu.be/T03BdNdnDis?si=2kXOTwQhXZ1gjg2y" target="_blank" rel="noopener noreferrer">Watch our Logic Gates project <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="project-card project-card--reverse" id="hour-of-code">
+          <div class="project-card__gallery">
+            <div class="gallery-images">
+              <img class="gallery-image gallery-image--landscape" src="../assets/images/projects/hour-of-code-center-01.jpg" alt="Students and volunteers holding certificates at Children and Youth Development Center No. 6" width="1024" height="768">
+            </div>
+          </div>
+          <div class="project-card__info">
+            <p class="eyebrow">Project 02 / Coding activity</p>
+            <h2>Hour of Code</h2>
+            <p>We selected Children and Youth Development Center No. 6 for this project. We were happy to make the kids’ day by visiting and teaching them something they had not seen before.</p>
+          </div>
+        </article>
+
+        <article class="project-card" id="robotics">
+          <div class="project-card__gallery">
+            <div class="gallery-images">
+              <img class="gallery-image gallery-image--portrait" src="../assets/images/projects/robotics-ev3-01.jpg" alt="EV3 Mindstorms robot positioned on its line-following course" width="768" height="1024">
+            </div>
+          </div>
+          <div class="project-card__info">
+            <p class="eyebrow">Project 03 / Robotics</p>
+            <h2>Robotics</h2>
+            <p>Our team wrote code for an EV3 Mindstorms robot that had to follow complex black lines.</p>
+            <a class="text-link project-video-link" href="https://youtu.be/BubeeZlYiHc?si=a-WcWwSZDv4LZNBz" target="_blank" rel="noopener noreferrer">Watch the EV3 robot follow the line <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+      </section>
+      <section class="project-end container">
+        <p>More projects will go here as I finish them.</p>
+        <a class="text-link" href="contact.html">Get in touch <span aria-hidden="true">↗</span></a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-main">
+        <a class="wordmark wordmark--footer" href="../index.html">raul<span>.</span></a>
+        <p>Thanks for stopping by. You can find me here:</p>
+        <div class="social-links">
+          <a class="icon-link" href="https://github.com/raul091r/raul091r.github.io" aria-label="GitHub repository" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.56.1.76-.24.76-.54v-2.1c-3.1.68-3.76-1.32-3.76-1.32-.5-1.29-1.23-1.63-1.23-1.63-1.01-.7.08-.69.08-.69 1.12.08 1.71 1.15 1.71 1.15 1 .1.74 2.12 3.17 1.5.1-.73.39-1.22.7-1.5-2.48-.28-5.09-1.24-5.09-5.52 0-1.22.44-2.21 1.15-2.99-.12-.28-.5-1.42.11-2.95 0 0 .94-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.11-1.44 3.05-1.14 3.05-1.14.61 1.53.23 2.67.11 2.95.72.78 1.15 1.77 1.15 2.99 0 4.29-2.61 5.23-5.1 5.51.4.35.75 1.02.75 2.06v3.05c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z"/></svg>
+          </a>
+          <a class="icon-link" href="mailto:ravazov28827@ada.edu.az" aria-label="Email Raul">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5h18A1.5 1.5 0 0 1 22.5 7v10a1.5 1.5 0 0 1-1.5 1.5H3A1.5 1.5 0 0 1 1.5 17V7A1.5 1.5 0 0 1 3 5.5Zm0 2v.2l9 5.8 9-5.8v-.2H3Zm18 9V10l-8.46 5.45a1 1 0 0 1-1.08 0L3 10v6.5h18Z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <span>© <span data-current-year>2026</span> Raul</span>
+        <span>Made by me, with plain HTML, CSS, and JavaScript.</span>
+      </div>
+    </footer>
+  </body>
+</html>

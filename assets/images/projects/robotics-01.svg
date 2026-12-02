@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" role="img" aria-labelledby="title">
+  <title id="title">Robotics project photo placeholder one</title>
+  <rect width="900" height="620" fill="#111a30"/>
+  <path d="M0 455h900v165H0z" fill="#172943"/>
+  <g stroke="#65eadf" stroke-width="8">
+    <path d="M265 378h370v56H265z" fill="#20344e"/>
+    <path d="M340 378V250h220v128" fill="#ff71ad"/>
+    <path d="M382 250v-62h136v62" fill="#20344e"/>
+    <circle cx="340" cy="454" r="43" fill="#65eadf"/><circle cx="560" cy="454" r="43" fill="#65eadf"/>
+    <circle cx="340" cy="454" r="13" fill="#ff71ad"/><circle cx="560" cy="454" r="13" fill="#ff71ad"/>
+  </g>
+  <circle cx="450" cy="219" r="14" fill="#65eadf"/>
+  <path d="M450 188v-46m-50 15h100" stroke="#ff71ad" stroke-linecap="round" stroke-width="8"/>
+  <text x="450" y="555" fill="#65eadf" font-family="monospace" font-size="19" text-anchor="middle">REPLACE WITH YOUR ROBOTICS PROJECT PHOTO</text>
+</svg>

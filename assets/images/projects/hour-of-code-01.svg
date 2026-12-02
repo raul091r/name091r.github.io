@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" role="img" aria-labelledby="title">
+  <title id="title">Hour of Code activity screenshot placeholder one</title>
+  <rect width="900" height="620" fill="#101a30"/>
+  <rect x="118" y="86" width="664" height="402" rx="12" fill="#182843" stroke="#38526d" stroke-width="3"/>
+  <rect x="118" y="86" width="664" height="54" rx="12" fill="#263d5b"/>
+  <circle cx="154" cy="113" r="7" fill="#ff71ad"/><circle cx="180" cy="113" r="7" fill="#65eadf"/>
+  <g fill="#ff71ad">
+    <rect x="205" y="190" width="122" height="58" rx="8"/><rect x="205" y="274" width="122" height="58" rx="8"/>
+    <rect x="205" y="358" width="122" height="58" rx="8"/>
+  </g>
+  <g fill="#101a30" font-family="monospace" font-size="22" text-anchor="middle">
+    <text x="266" y="226">START</text><text x="266" y="310">MOVE</text><text x="266" y="394">DONE</text>
+  </g>
+  <path d="M327 219h115v84h120" fill="none" stroke="#65eadf" stroke-width="5"/>
+  <path d="m546 287 18 16-18 16" fill="none" stroke="#65eadf" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/>
+  <text x="450" y="535" fill="#65eadf" font-family="monospace" font-size="19" text-anchor="middle">REPLACE WITH YOUR HOUR OF CODE SCREENSHOT</text>
+</svg>

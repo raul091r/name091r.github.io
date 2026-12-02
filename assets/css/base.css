@@ -1,0 +1,135 @@
+:root {
+  color-scheme: dark;
+  --color-ink: #f3f5ff;
+  --color-muted: #b6c2d8;
+  --color-paper: #080d1c;
+  --color-white: #f3f5ff;
+  --color-surface: #111a30;
+  --color-green: #64f4e3;
+  --color-green-dark: #ff71ad;
+  --color-lime: #ff71ad;
+  --color-line: #263550;
+  --font-body: "Manrope", sans-serif;
+  --font-mono: "DM Mono", monospace;
+  --font-display: "Orbitron", sans-serif;
+  --container-width: 1120px;
+  --page-gutter: clamp(1.25rem, 5vw, 5rem);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  position: relative;
+  isolation: isolate;
+  margin: 0;
+  background-color: var(--color-paper);
+  background-image:
+    radial-gradient(ellipse at 82% 4%, rgb(26 108 139 / 20%), transparent 34rem),
+    radial-gradient(ellipse at 8% 30%, rgb(107 39 100 / 14%), transparent 32rem),
+    linear-gradient(90deg, transparent 49.9%, rgb(100 244 227 / 4%) 50%, transparent 50.1%),
+    linear-gradient(0deg, transparent 49.9%, rgb(100 244 227 / 4%) 50%, transparent 50.1%);
+  background-size: auto, auto, 64px 64px, 64px 64px;
+  background-attachment: fixed;
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+
+body::before {
+  position: fixed;
+  z-index: -1;
+  inset: 0;
+  background: url("../images/background/miami-night-shadows.svg") center bottom / cover no-repeat;
+  content: "";
+  opacity: .38;
+  pointer-events: none;
+}
+
+img,
+svg {
+  display: block;
+}
+
+img {
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  font: inherit;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-green);
+  outline-offset: 4px;
+  box-shadow: 0 0 0 6px rgb(100 244 227 / 15%);
+}
+
+::selection {
+  background: var(--color-lime);
+  color: #080d1c;
+}
+
+.sr-only {
+  position: absolute;
+  overflow: hidden;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  border: 0;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  clip-path: inset(50%);
+}
+
+.skip-link {
+  position: fixed;
+  z-index: 20;
+  top: 1rem;
+  left: 1rem;
+  padding: .65rem 1rem;
+  transform: translateY(-160%);
+  border: 1px solid var(--color-green);
+  background: var(--color-surface);
+  color: var(--color-ink);
+  text-decoration: none;
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+}
+
+@media (max-width: 760px) {
+  body::before {
+    background-size: auto 100%;
+    background-position: 40% bottom;
+    opacity: .3;
+  }
+}

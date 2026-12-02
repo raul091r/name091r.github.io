@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" role="img" aria-labelledby="title">
+  <title id="title">Logic Gates project screenshot placeholder one</title>
+  <rect width="900" height="620" fill="#111a30"/>
+  <path d="M0 465h900" stroke="#34516a" stroke-width="2"/>
+  <g fill="none" stroke="#65eadf" stroke-width="7">
+    <path d="M105 170h190v80H105zM105 355h190v80H105z"/>
+    <path d="M295 210h160M295 395h160M570 300h190"/>
+    <path d="M455 230c65 0 115 30 115 70s-50 70-115 70h-42V230z"/>
+    <circle cx="593" cy="300" r="18" fill="#111a30"/>
+  </g>
+  <g fill="#ff71ad">
+    <circle cx="105" cy="210" r="8"/><circle cx="105" cy="395" r="8"/>
+    <circle cx="760" cy="300" r="9"/>
+  </g>
+  <text x="450" y="525" fill="#65eadf" font-family="monospace" font-size="19" text-anchor="middle">REPLACE WITH YOUR LOGIC GATES PHOTO</text>
+</svg>
