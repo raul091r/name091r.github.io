@@ -1,38 +1,26 @@
-# Raul's portfolio
+# Personal Portfolio & Web Project (`name091r.github.io`)
 
-A small, multi-page portfolio built with plain HTML, CSS, and JavaScript. It is
-set up to publish as a GitHub Pages project site.
+A multi-page personal website and portfolio hosted on **GitHub Pages**.
 
-## Pages
+## Live Site & Repository
 
-- `index.html` — home
-- `pages/about.html` — background, education, skills, and activities
-- `pages/projects.html` — Logic Gates, Hour of Code, and Robotics
-- `pages/contact.html` — contact details
+* **GitHub Pages:** `https://raul091r.github.io/name091r.github.io/`[cite: 1]
+* **Repository:** `https://github.com/raul091r/name091r.github.io`[cite: 1]
 
-## Personalize the site
+## Project Structure
 
-Search the pages for `[PLACEHOLDER:` and replace each note with your own
-details. In particular, add your email address and fill in the qualifications,
-skills, activities, and project specifics that are accurate for you.
+```text
+├── assets/          # Static assets (CSS stylesheets, JavaScript files, images)
+├── pages/           # Additional pages (e.g., projects.html)
+├── index.html       # Main landing page
+└── README.md        # Project documentation
+```[cite: 1]
 
-Replace the sample SVGs in `assets/images/profile/` and
-`assets/images/projects/` with your own photos or screenshots. Keep the image
-filenames or update the matching paths and alt text in `pages/projects.html`.
-The SVG files are labeled placeholders and can also be edited as temporary
-stand-ins.
+## Running Locally
 
-## Publish with GitHub Pages
+To preview the site locally before pushing changes to GitHub:
 
-1. Push this repository to GitHub.
-2. Open **Settings → Pages** for the repository.
-3. Choose **Deploy from a branch**, select `main` and `/ (root)`, then save.
-4. Open the published URL shown in the Pages settings.
-
-All page links use relative paths so the site works from the repository's
-GitHub Pages URL as well as a local web server.
-
-## Local preview
-
-From the repository root, run `python3 -m http.server 8000`, then open
-`http://localhost:8000`.
+1. Open the workspace in VS Code or GitHub Codespaces (or clone the repository)[cite: 1]:
+   ```bash
+   git clone [https://github.com/raul091r/name091r.github.io.git](https://github.com/raul091r/name091r.github.io.git)
+   cd name091r.github.io
