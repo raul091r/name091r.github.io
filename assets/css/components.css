@@ -215,18 +215,7 @@
 
 .gallery-image {
   width: 100%;
-  aspect-ratio: 900 / 620;
-  object-fit: cover;
-}
-
-.gallery-image--portrait {
-  aspect-ratio: 3 / 4;
-  object-fit: contain;
-  background: #080d1c;
-}
-
-.gallery-image--landscape {
-  aspect-ratio: 4 / 3;
+  height: auto;
 }
 
 .gallery-image[hidden] {
